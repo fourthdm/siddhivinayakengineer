@@ -1,4 +1,5 @@
 import { Component } from '@angular/core';
+import { Router } from '@angular/router';
 import emailjs from '@emailjs/browser';
 
 @Component({
@@ -7,6 +8,9 @@ import emailjs from '@emailjs/browser';
   styleUrls: ['./contact.component.css']
 })
 export class ContactComponent {
+
+  constructor(private router: Router) { }
+
   sendEmail(event: Event) {
     event.preventDefault();
 
@@ -18,7 +22,9 @@ export class ContactComponent {
       // 'h-OgB_ZELwY6SnxLu'        // e.g., public_zzzzzz
     ).then(
       () => {
-        alert('Enquiry sent successfully!');
+        // Navigate to Thank You page
+        this.router.navigate(['/thankyou']);
+        // alert('Enquiry sent successfully!');
       },
       (error) => {
         console.error('FAILED...', error);
@@ -29,13 +35,10 @@ export class ContactComponent {
     (event.target as HTMLFormElement).reset();
   }
 
-
-  constructor() {
-  }
-
   ngOnInit(): void {
 
   }
+
   selectedFile: any;
 
   // File Upload

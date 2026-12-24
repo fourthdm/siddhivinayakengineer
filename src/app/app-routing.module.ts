@@ -28,6 +28,7 @@ import { EmersonComponent } from './casestudies/emerson/emerson.component';
 import { BuildingventilationComponent } from './pages/buildingventilation/buildingventilation.component';
 import { AnnualmaintenceComponent } from './pages/annualmaintence/annualmaintence.component';
 import { HvacvitoutsComponent } from './pages/hvacvitouts/hvacvitouts.component';
+import { ThankyouComponent } from './common/thankyou/thankyou.component';
 
 const routes: Routes = [
   {
@@ -185,6 +186,12 @@ const routes: Routes = [
     data: {
       canonical: 'https://www.svespl.in/sitemap'
     }
+  },
+  {
+    path: 'thankyou', component: ThankyouComponent,
+    // data: {
+    //   canonical: 'https://www.svespl.in/sitemap'
+    // }
   },
   { path: '**', redirectTo: '' }
 ];

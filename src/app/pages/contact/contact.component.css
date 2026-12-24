@@ -148,6 +148,18 @@
     color: #F16F24;
 }
 
+.mobiles {
+    font-size: 18px;
+    font-weight: 600;
+    color: #000;
+}
+
+.mobiles:hover {
+    font-size: 22px;
+    font-weight: 600;
+    color: #F16F24;
+}
+
 a {
     color: #000;
 }

@@ -44,6 +44,7 @@ import { SolutioncardComponent } from './pages/solutioncard/solutioncard.compone
 import { BuildingventilationComponent } from './pages/buildingventilation/buildingventilation.component';
 import { AnnualmaintenceComponent } from './pages/annualmaintence/annualmaintence.component';
 import { HvacvitoutsComponent } from './pages/hvacvitouts/hvacvitouts.component';
+import { ThankyouComponent } from './common/thankyou/thankyou.component';
 @NgModule({
   declarations: [
     AppComponent,
@@ -83,7 +84,8 @@ import { HvacvitoutsComponent } from './pages/hvacvitouts/hvacvitouts.component'
     SolutioncardComponent,
     BuildingventilationComponent,
     AnnualmaintenceComponent,
-    HvacvitoutsComponent
+    HvacvitoutsComponent,
+    ThankyouComponent
   ],
   imports: [
     BrowserModule,
