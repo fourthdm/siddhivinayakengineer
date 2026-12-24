@@ -1,0 +1,43 @@
+img{
+    width: 100%;
+}
+
+
+.btn-oranges {
+    background: #F16F24;
+    color: #F16F24;
+    /* color: #FFFFFF; */
+    /* padding: 18px 34px; */
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    line-height: 20px;
+    /* margin-right: 1%; */
+    /* width: 100%; */
+    padding: 10px;
+    border-radius: 0%;
+    cursor: pointer;
+    font-size: 14px;
+
+    bottom: 10%;
+   
+    z-index: 2;
+    background-attachment: fixed;
+    
+}
+.btn-home {
+  background: #f16f24;
+  color: white;
+  border: none;
+  padding: 12px 30px;
+  border-radius: 5px;
+  margin-top: 40%;
+  cursor: pointer;
+}
+
+.btn-oranges:hover {
+    background: #D85F18;
+    color: #FFFFFF;
+    line-height: 20px;
+    cursor: pointer;
+    box-shadow: 0 1px 0 0 rgba(22, 30, 42, 0.04);
+}
